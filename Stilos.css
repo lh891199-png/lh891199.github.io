@@ -1,0 +1,62 @@
+p{
+    color: blue;
+    font-style: italic;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.botones{
+    text-align: center;
+    margin-top: 20px;
+    color: gold;
+}
+.Pregunta{
+    font-style: italic;
+    color: black;
+    background-color: gold;
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 3px;
+    margin: 10px;
+    border-width: 1px;
+    border-color: black;
+    border-style: solid;
+}
+
+.Final{
+    color: black;
+    font-style: italic;
+    background-color: gold;
+    padding-top: 3px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 3px;
+    border-width: 1px;
+    border-color: black;
+    border-style: solid;
+    
+}
+.Imagen{
+    text-align: center;
+    margin-top: 20px;
+}
+.Imagen img {
+    width: 900px;
+    border-color: black;
+    border-style: solid;
+}
+
+h1{
+    color: blue;
+    font-style: italic;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 30px;
+}
+.denuevo{
+    color: black;
+    background-color: cornflowerblue;
+    font-style: italic;
+    margin: 10px;
+}
